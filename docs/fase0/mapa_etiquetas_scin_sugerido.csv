@@ -1,0 +1,371 @@
+etiqueta_scin,casos_que_la_mencionan,peso_total,rama,hoja,alarma,revisado,revisor_1,revisor_2,nota
+Eczema,1056,464.4,Inflamatoria,,0,0,,,sugerencia automática
+Allergic Contact Dermatitis,873,341.58,Inflamatoria,,0,0,,,sugerencia automática
+Urticaria,332,183.37,Inflamatoria,,0,0,,,sugerencia automática
+Insect Bite,403,168.56,Inflamatoria,,0,0,,,sugerencia automática
+Folliculitis,268,123.84,Inflamatoria,,0,0,,,sugerencia automática
+Psoriasis,308,108.66,Inflamatoria,,0,0,,,sugerencia automática
+Irritant Contact Dermatitis,249,91.17,Inflamatoria,,0,0,,,sugerencia automática
+Tinea,206,75.34,Inflamatoria,,0,0,,,sugerencia automática
+Herpes Simplex,141,64.95,Inflamatoria,,0,0,,,sugerencia automática
+Herpes Zoster,142,63.91,Inflamatoria,,1,0,,,sugerencia automática
+"Acute dermatitis, NOS",124,55.59,Inflamatoria,,0,0,,,sugerencia automática
+Acne,98,49.67,Inflamatoria,,0,0,,,sugerencia automática
+Impetigo,121,47.65,Inflamatoria,,0,0,,,sugerencia automática
+Drug Rash,148,46.52,Inflamatoria,,1,0,,,sugerencia automática
+Pigmented purpuric eruption,98,43.42,Inflamatoria,,0,0,,,sugerencia automática
+Leukocytoclastic Vasculitis,99,41.37,Inflamatoria,,1,0,,,sugerencia automática
+Hypersensitivity,113,35.34,Inflamatoria,,0,0,,,sugerencia automática
+Pityriasis rosea,80,33.05,Inflamatoria,,0,0,,,sugerencia automática
+O/E - ecchymoses present,50,31.3,Excluir,,0,0,,,sugerencia automática
+Tinea Versicolor,53,30.01,Inflamatoria,,0,0,,,sugerencia automática
+Lichen Simplex Chronicus,78,29.81,Inflamatoria,,0,0,,,sugerencia automática
+Lichen planus/lichenoid eruption,89,28.59,Inflamatoria,,0,0,,,sugerencia automática
+CD - Contact dermatitis,70,27.5,Inflamatoria,,0,0,,,sugerencia automática
+Keratosis pilaris,61,26.69,Inflamatoria,,0,0,,,sugerencia automática
+Rosacea,52,26.39,Inflamatoria,,0,0,,,sugerencia automática
+Molluscum Contagiosum,63,25.86,Inflamatoria,,0,0,,,sugerencia automática
+Viral Exanthem,82,25.85,Inflamatoria,,0,0,,,sugerencia automática
+Stasis Dermatitis,70,25.11,Inflamatoria,,0,0,,,sugerencia automática
+Granuloma annulare,59,24.72,Inflamatoria,,0,0,,,sugerencia automática
+Acute and chronic dermatitis,47,22.87,Inflamatoria,,0,0,,,sugerencia automática
+Purpura,36,18.89,Inflamatoria,,0,0,,,sugerencia automática
+Seborrheic Dermatitis,46,18.68,Inflamatoria,,0,0,,,sugerencia automática
+Scabies,63,17.83,Inflamatoria,,0,0,,,sugerencia automática
+"Chronic dermatitis, NOS",27,17.39,Inflamatoria,,0,0,,,sugerencia automática
+Verruca vulgaris,40,16.73,Inflamatoria,,0,0,,,sugerencia automática
+"Abrasion, scrape, or scab",48,16.62,Excluir,,0,0,,,sugerencia automática
+Photodermatitis,43,15.71,Inflamatoria,,0,0,,,sugerencia automática
+Abscess,41,15.25,Inflamatoria,,0,0,,,sugerencia automática
+SCC/SCCIS,37,14.28,Tumoral,cec,0,0,,,sugerencia automática
+Prurigo nodularis,27,14.03,Inflamatoria,,0,0,,,sugerencia automática
+Perioral Dermatitis,26,13.96,Inflamatoria,,0,0,,,sugerencia automática
+Scar Condition,23,13.35,Excluir,,0,0,,,sugerencia automática
+Miliaria,36,12.83,Inflamatoria,,0,0,,,sugerencia automática
+Erythema multiforme,33,12.49,Inflamatoria,,0,0,,,sugerencia automática
+Cellulitis,39,12.04,Inflamatoria,,1,0,,,sugerencia automática
+Intertrigo,31,11.71,Inflamatoria,,0,0,,,sugerencia automática
+Inflicted skin lesions,29,11.06,Excluir,,0,0,,,sugerencia automática
+Cutaneous lupus,31,11.0,Inflamatoria,,0,0,,,sugerencia automática
+Actinic Keratosis,22,10.4,Tumoral,q_actinica,0,0,,,sugerencia automática
+Post-Inflammatory hyperpigmentation,28,10.07,Excluir,,0,0,,,sugerencia automática
+Xerosis,24,8.94,Inflamatoria,,0,0,,,sugerencia automática
+Lichen nitidus,27,8.46,Inflamatoria,,0,0,,,sugerencia automática
+Basal Cell Carcinoma,21,8.44,Tumoral,cbc,0,0,,,sugerencia automática
+Syphilis,32,8.05,Inflamatoria,,0,0,,,sugerencia automática
+Erythema ab igne,16,7.87,Inflamatoria,,0,0,,,sugerencia automática
+Pityriasis lichenoides,28,7.55,Inflamatoria,,0,0,,,sugerencia automática
+SK/ISK,17,7.43,Tumoral,q_seborreica,0,0,,,sugerencia automática
+Hidradenitis,14,7.16,Inflamatoria,,0,0,,,sugerencia automática
+Infected eczema,23,7.02,Inflamatoria,,0,0,,,sugerencia automática
+Cyst,20,6.91,Excluir,,0,0,,,sugerencia automática
+Cutaneous sarcoidosis,24,6.86,Inflamatoria,,0,0,,,sugerencia automática
+Hemangioma,15,6.45,Excluir,,0,0,,,sugerencia automática
+Skin and soft tissue atypical mycobacterial infection,25,5.72,Inflamatoria,,0,0,,,sugerencia automática
+Confluent and reticulate papillomatosis,8,5.66,,,0,0,,,sin sugerencia: revisar
+Cutaneous T Cell Lymphoma,16,5.58,Excluir,,0,0,,,sugerencia automática
+Ecthyma,11,5.22,Inflamatoria,,0,0,,,sugerencia automática
+Candida intertrigo,13,5.06,Inflamatoria,,0,0,,,sugerencia automática
+Burn of skin,16,5.05,Excluir,,0,0,,,sugerencia automática
+Livedo reticularis,10,4.91,,,0,0,,,sin sugerencia: revisar
+Superficial wound of body region,10,4.67,Excluir,,0,0,,,sugerencia automática
+Deep fungal infection,16,4.41,Inflamatoria,,0,0,,,sugerencia automática
+Melanocytic Nevus,12,4.32,Tumoral,nevo,0,0,,,sugerencia automática
+Skin infection,15,4.29,Inflamatoria,,0,0,,,sugerencia automática
+Cutaneous larva migrans,9,4.01,Inflamatoria,,0,0,,,sugerencia automática
+Lichen spinulosus,11,3.95,Inflamatoria,,0,0,,,sugerencia automática
+Vasculitis of the skin,10,3.92,Inflamatoria,,1,0,,,sugerencia automática
+Bullous Pemphigoid,9,3.85,Inflamatoria,,0,0,,,sugerencia automática
+Erythema migrans,11,3.76,Inflamatoria,,0,0,,,sugerencia automática
+Porokeratosis,13,3.73,,,0,0,,,sin sugerencia: revisar
+O/E - petechiae on skin,7,3.66,,,0,0,,,sin sugerencia: revisar
+Dermatofibroma,8,3.65,Excluir,,0,0,,,sugerencia automática
+Kaposi's sarcoma of skin,13,3.65,Excluir,,0,0,,,sugerencia automática
+Onychomycosis,7,3.61,Excluir,,0,0,,,sugerencia automática
+Milia,11,3.57,,,0,0,,,sin sugerencia: revisar
+Remove from labeling tool,12,3.44,Excluir,,0,0,,,sugerencia automática
+Geographic tongue,8,3.37,,,0,0,,,sin sugerencia: revisar
+Paronychia,5,3.32,Inflamatoria,,0,0,,,sugerencia automática
+Dermatitis herpetiformis,14,3.16,Inflamatoria,,0,0,,,sugerencia automática
+Lichenified eczematous dermatitis,6,3.09,Inflamatoria,,0,0,,,sugerencia automática
+Annular erythema,7,2.87,Inflamatoria,,0,0,,,sugerencia automática
+Vitiligo,6,2.82,Excluir,,0,0,,,sugerencia automática
+Erythema annulare centrifugum,13,2.78,Inflamatoria,,0,0,,,sugerencia automática
+Melasma,5,2.73,Excluir,,0,0,,,sugerencia automática
+"Contact dermatitis, NOS",10,2.66,Inflamatoria,,0,0,,,sugerencia automática
+Localized skin infection,11,2.63,Inflamatoria,,0,0,,,sugerencia automática
+Erythema nodosum,8,2.61,Inflamatoria,,0,0,,,sugerencia automática
+Lichen striatus,4,2.55,Inflamatoria,,0,0,,,sugerencia automática
+Acanthosis nigricans,5,2.54,,,0,0,,,sin sugerencia: revisar
+Ichthyosis,6,2.38,,,0,0,,,sin sugerencia: revisar
+Traumatic petechiae,7,2.37,,,0,0,,,sin sugerencia: revisar
+Grover's disease,10,2.34,Inflamatoria,,0,0,,,sugerencia automática
+Amyloidosis of skin,9,2.26,,,0,0,,,sin sugerencia: revisar
+O/E - petechiae present,3,2.17,,,0,0,,,sin sugerencia: revisar
+Morphea/Scleroderma,6,2.11,Inflamatoria,,0,0,,,sugerencia automática
+Post-Inflammatory hypopigmentation,6,2.11,Excluir,,0,0,,,sugerencia automática
+Chilblain,6,2.1,Inflamatoria,,0,0,,,sugerencia automática
+O/E - pustules,4,2.1,Inflamatoria,,0,0,,,sugerencia automática
+Animal bite - wound,7,2.07,Excluir,,0,0,,,sugerencia automática
+Parapsoriasis,8,2.07,Inflamatoria,,0,0,,,sugerencia automática
+Idiopathic guttate hypomelanosis,2,2.0,,,0,0,,,sin sugerencia: revisar
+Venous Stasis Ulcer,2,2.0,,,0,0,,,sin sugerencia: revisar
+Prurigo,4,1.99,Inflamatoria,,0,0,,,sugerencia automática
+Epidermal nevus,5,1.96,Excluir,,0,0,,,sugerencia automática
+Keratoderma,6,1.89,,,0,0,,,sin sugerencia: revisar
+Hand foot and mouth disease,4,1.84,Inflamatoria,,0,0,,,sugerencia automática
+Perforating dermatosis,7,1.84,,,0,0,,,sin sugerencia: revisar
+Condyloma acuminatum,4,1.83,,,0,0,,,sin sugerencia: revisar
+Keratosis,6,1.83,,,0,0,,,sin sugerencia: revisar
+Lichenoid myxedema,6,1.81,Inflamatoria,,0,0,,,sugerencia automática
+Pityriasis rubra pilaris,8,1.8,Inflamatoria,,0,0,,,sugerencia automática
+Sunburn,6,1.77,Excluir,,0,0,,,sugerencia automática
+Pruritic urticarial papules and plaques of pregnancy,6,1.69,Inflamatoria,,0,0,,,sugerencia automática
+Melanoma,7,1.67,Tumoral,melanoma,0,0,,,sugerencia automática
+Contact dermatitis caused by Rhus diversiloba,3,1.66,Inflamatoria,,0,0,,,sugerencia automática
+Pyogenic granuloma,4,1.63,Excluir,,0,0,,,sugerencia automática
+Skin cancer,7,1.59,Excluir,,0,0,,,sugerencia automática
+HK - Hyperkeratosis,4,1.5,,,0,0,,,sin sugerencia: revisar
+Koebner phenomenon,4,1.48,,,0,0,,,sin sugerencia: revisar
+Atypical Nevus,5,1.46,Tumoral,nevo,0,0,,,sugerencia automática
+Foreign body reaction of the skin,3,1.44,Excluir,,0,0,,,sugerencia automática
+AKV - Acrokeratosis verruciformis,3,1.4,,,0,0,,,sin sugerencia: revisar
+Erythema gyratum repens,4,1.4,Inflamatoria,,0,0,,,sugerencia automática
+Pityriasis alba,4,1.37,Inflamatoria,,0,0,,,sugerencia automática
+Hemosiderin pigmentation of skin due to venous insufficiency,2,1.33,Excluir,,0,0,,,sugerencia automática
+Lymphangioma,5,1.33,Excluir,,0,0,,,sugerencia automática
+Psoriasiform dermatitis,4,1.33,Inflamatoria,,0,0,,,sugerencia automática
+Traumatic blister,2,1.33,,,0,0,,,sin sugerencia: revisar
+Traumatic ulcer,2,1.33,,,0,0,,,sin sugerencia: revisar
+Skin ulcer,2,1.29,,,0,0,,,sin sugerencia: revisar
+Candidal intertrigo,6,1.27,Inflamatoria,,0,0,,,sugerencia automática
+Clavus,4,1.26,,,0,0,,,sin sugerencia: revisar
+Necrobiosis lipoidica,5,1.25,,,0,0,,,sin sugerencia: revisar
+Sweet syndrome,5,1.23,Inflamatoria,,0,0,,,sugerencia automática
+Chicken pox exanthem,2,1.13,Inflamatoria,,0,0,,,sugerencia automática
+Granulomatous disorder of the skin and subcutaneous tissue,4,1.13,,,0,0,,,sin sugerencia: revisar
+Blister,3,1.11,,,0,0,,,sin sugerencia: revisar
+Livedoid vasculopathy,4,1.11,,,0,0,,,sin sugerencia: revisar
+Granuloma faciale,5,1.08,,,0,0,,,sin sugerencia: revisar
+Contact purpura,3,1.07,Inflamatoria,,0,0,,,sugerencia automática
+Acute generalised exanthematous pustulosis,3,1.05,Inflamatoria,,0,0,,,sugerencia automática
+Rheumatoid nodule,2,1.05,,,0,0,,,sin sugerencia: revisar
+Acute constitutional eczema,2,1.02,Inflamatoria,,0,0,,,sugerencia automática
+Calcinosis cutis,4,1.02,,,0,0,,,sin sugerencia: revisar
+Acute-on-chronic dyshidrotic eczema of hands,1,1.0,Inflamatoria,,0,0,,,sugerencia automática
+Agminate folliculitis,1,1.0,Inflamatoria,,0,0,,,sugerencia automática
+Arsenical keratosis,1,1.0,,,0,0,,,sin sugerencia: revisar
+Cheilitis,1,1.0,,,0,0,,,sin sugerencia: revisar
+Elephantiasis nostras,1,1.0,,,0,0,,,sin sugerencia: revisar
+Knuckle pads,1,1.0,,,0,0,,,sin sugerencia: revisar
+Lichenified eczema,1,1.0,Inflamatoria,,0,0,,,sugerencia automática
+Local infection of wound,1,1.0,Excluir,,0,0,,,sugerencia automática
+Melanin pigmentation due to exogenous substance,1,1.0,Excluir,,0,0,,,sugerencia automática
+O/E - vesicles present,1,1.0,,,0,0,,,sin sugerencia: revisar
+Pincer nail deformity,1,1.0,Excluir,,0,0,,,sugerencia automática
+Varicose veins of lower extremity,1,1.0,,,0,0,,,sin sugerencia: revisar
+varicose vein,1,1.0,,,0,0,,,sin sugerencia: revisar
+Linear IgA disease,3,0.99,,,0,0,,,sin sugerencia: revisar
+Skin lesion in drug addict,3,0.96,,,0,0,,,sin sugerencia: revisar
+Candida,4,0.95,Inflamatoria,,0,0,,,sugerencia automática
+Foot ulcer,2,0.95,,,0,0,,,sin sugerencia: revisar
+Localized cutaneous vasculitis,3,0.95,Inflamatoria,,1,0,,,sugerencia automática
+Pemphigus vulgaris,3,0.95,Inflamatoria,,0,0,,,sugerencia automática
+Phytophotodermatitis,4,0.95,Inflamatoria,,0,0,,,sugerencia automática
+Adnexal neoplasm,4,0.94,,,0,0,,,sin sugerencia: revisar
+Lichen sclerosus,3,0.92,Inflamatoria,,0,0,,,sugerencia automática
+Pseudolymphoma,5,0.91,Excluir,,0,0,,,sugerencia automática
+Onychodystrophy,2,0.9,Excluir,,0,0,,,sugerencia automática
+Cutaneous metastasis,2,0.88,,,0,0,,,sin sugerencia: revisar
+Inverse psoriasis,2,0.88,Inflamatoria,,0,0,,,sugerencia automática
+Pretibial myxedema,4,0.88,,,0,0,,,sin sugerencia: revisar
+Fungal dermatosis,3,0.86,,,0,0,,,sin sugerencia: revisar
+Pyoderma Gangrenosum,3,0.86,,,0,0,,,sin sugerencia: revisar
+Acne keloidalis,2,0.85,Excluir,,0,0,,,sugerencia automática
+Actinic granuloma,2,0.85,,,0,0,,,sin sugerencia: revisar
+Erythema dyschromicum perstans,2,0.85,Inflamatoria,,0,0,,,sugerencia automática
+Angiokeratoma of skin,3,0.82,,,0,0,,,sin sugerencia: revisar
+Flushing,2,0.82,,,0,0,,,sin sugerencia: revisar
+Inflammatory dermatosis,3,0.82,,,0,0,,,sin sugerencia: revisar
+Cutaneous leishmaniasis,3,0.8,,,0,0,,,sin sugerencia: revisar
+B-Cell Cutaneous Lymphoma,3,0.79,Excluir,,0,0,,,sugerencia automática
+Dermatosis due to flea,2,0.74,,,0,0,,,sin sugerencia: revisar
+Bullous dermatosis,2,0.73,,,0,0,,,sin sugerencia: revisar
+Foreign body,2,0.72,Excluir,,0,0,,,sugerencia automática
+Fox-Fordyce disease,2,0.71,,,0,0,,,sin sugerencia: revisar
+"Bullous dermatitis, NOS",2,0.68,Inflamatoria,,0,0,,,sugerencia automática
+Comedone,2,0.68,,,0,0,,,sin sugerencia: revisar
+Hematoma of skin,2,0.68,,,0,0,,,sin sugerencia: revisar
+Lentigo,3,0.68,Excluir,,0,0,,,sugerencia automática
+Lymphomatoid papulosis,3,0.68,Excluir,,0,0,,,sugerencia automática
+Acne urticata,1,0.67,Inflamatoria,,0,0,,,sugerencia automática
+Hemosiderin pigmentation of lower limb due to varicose veins of lower limb,1,0.67,Excluir,,0,0,,,sugerencia automática
+Poikiloderma,1,0.67,,,0,0,,,sin sugerencia: revisar
+Poisoning by nematocyst,1,0.67,Excluir,,0,0,,,sugerencia automática
+Bullous dermatitis,3,0.66,Inflamatoria,,0,0,,,sugerencia automática
+Eruptive odontogenic cyst,2,0.66,Excluir,,0,0,,,sugerencia automática
+Fungal dermatitis,2,0.66,Inflamatoria,,0,0,,,sugerencia automática
+SLE - Systemic lupus erythematosus-related syndrome,3,0.66,Inflamatoria,,0,0,,,sugerencia automática
+Hailey Hailey disease,3,0.65,,,0,0,,,sin sugerencia: revisar
+RMSF - Rocky Mountain spotted fever,3,0.64,,,0,0,,,sin sugerencia: revisar
+Burn erythema of back of hand,3,0.62,Excluir,,0,0,,,sugerencia automática
+Flagellate erythema,4,0.61,Inflamatoria,,0,0,,,sugerencia automática
+Drug induced abnormal pigmentation of skin,2,0.56,Excluir,,0,0,,,sugerencia automática
+Pemphigoid gestationis,2,0.56,Inflamatoria,,0,0,,,sugerencia automática
+Primary cutaneous lymphoma,4,0.56,Excluir,,0,0,,,sugerencia automática
+Ecthyma gangrenosum,1,0.55,Inflamatoria,,0,0,,,sugerencia automática
+Eruptive xanthoma,1,0.55,,,0,0,,,sin sugerencia: revisar
+Hyperpigmentation,1,0.55,Excluir,,0,0,,,sugerencia automática
+Jessner lymphocytic infiltrate,1,0.55,,,0,0,,,sin sugerencia: revisar
+Keratolysis exfoliativa,1,0.55,,,0,0,,,sin sugerencia: revisar
+Leukonychia,1,0.55,,,0,0,,,sin sugerencia: revisar
+Majocchi granuloma,1,0.55,,,0,0,,,sin sugerencia: revisar
+Morbilliform eruption,1,0.55,Inflamatoria,,0,0,,,sugerencia automática
+On examination - follicular pustules,1,0.55,Inflamatoria,,0,0,,,sugerencia automática
+TMEP - telangiectasia macularis eruptiva perstans,1,0.55,,,0,0,,,sin sugerencia: revisar
+unilateral laterothoracic exanthem,1,0.55,Inflamatoria,,0,0,,,sugerencia automática
+wound/abrasion,1,0.55,Excluir,,0,0,,,sugerencia automática
+Nail dystrophy due to trauma,3,0.53,Excluir,,0,0,,,sugerencia automática
+Dermatomyositis,3,0.52,,,0,0,,,sin sugerencia: revisar
+Nail dystrophy,2,0.52,Excluir,,0,0,,,sugerencia automática
+Autoimmune diseases affecting skin,2,0.51,,,0,0,,,sin sugerencia: revisar
+Infection of skin,2,0.51,Inflamatoria,,0,0,,,sugerencia automática
+Frontal fibrosing alopecia,1,0.5,Excluir,,0,0,,,sugerencia automática
+Furuncle,1,0.5,Inflamatoria,,0,0,,,sugerencia automática
+Mastocytoma,1,0.5,,,0,0,,,sin sugerencia: revisar
+Petechiae,2,0.5,,,0,0,,,sin sugerencia: revisar
+Pressure ulcer,1,0.5,,,0,0,,,sin sugerencia: revisar
+Skin atrophy,1,0.5,,,0,0,,,sin sugerencia: revisar
+Traction alopecia,1,0.5,Excluir,,0,0,,,sugerencia automática
+granular parakeratosis,1,0.5,,,0,0,,,sin sugerencia: revisar
+hyperlinear palm,1,0.5,,,0,0,,,sin sugerencia: revisar
+Burn erythema of lower leg,2,0.48,Excluir,,0,0,,,sugerencia automática
+Cutaneous lyme disease,3,0.45,,,0,0,,,sin sugerencia: revisar
+Ingrown hair,2,0.45,Excluir,,0,0,,,sugerencia automática
+Mycetoma,2,0.45,,,0,0,,,sin sugerencia: revisar
+Secondary impetiginization,2,0.45,,,0,0,,,sin sugerencia: revisar
+Benign cutaneous vascular tumor,2,0.44,,,0,0,,,sin sugerencia: revisar
+Small plaque parapsoriasis,2,0.42,Inflamatoria,,0,0,,,sugerencia automática
+Acute dermatitis,1,0.41,Inflamatoria,,0,0,,,sugerencia automática
+Acute vesicular dermatitis,1,0.41,Inflamatoria,,0,0,,,sugerencia automática
+Candida infection of flexural skin,1,0.41,Inflamatoria,,0,0,,,sugerencia automática
+Itchy skin eruption,1,0.41,Inflamatoria,,0,0,,,sugerencia automática
+On examination - hemorrhagic bullae,1,0.41,,,0,0,,,sin sugerencia: revisar
+Vascular nevus of skin,1,0.41,Excluir,,0,0,,,sugerencia automática
+pathergy,1,0.41,,,0,0,,,sin sugerencia: revisar
+Histiocytosis of skin,1,0.4,,,0,0,,,sin sugerencia: revisar
+Neoplasm of uncertain behavior of skin of arm,1,0.4,,,0,0,,,sin sugerencia: revisar
+Darier's disease,2,0.37,,,0,0,,,sin sugerencia: revisar
+Leukemia cutis,2,0.37,,,0,0,,,sin sugerencia: revisar
+Panniculitis,2,0.36,,,0,0,,,sin sugerencia: revisar
+Blood blister,1,0.35,,,0,0,,,sin sugerencia: revisar
+Chemical leukoderma,2,0.35,,,0,0,,,sin sugerencia: revisar
+Allergic contact dermatitis caused by allergenic hapten derived from plant,1,0.33,Inflamatoria,,0,0,,,sugerencia automática
+Anetoderma,1,0.33,,,0,0,,,sin sugerencia: revisar
+Berloque dermatitis,1,0.33,Inflamatoria,,0,0,,,sugerencia automática
+Burn erythema of neck,1,0.33,Excluir,,0,0,,,sugerencia automática
+Burn of forearm,1,0.33,Excluir,,0,0,,,sugerencia automática
+Cat scratch injury,1,0.33,,,0,0,,,sin sugerencia: revisar
+Clinical neurofibromatosis,1,0.33,,,0,0,,,sin sugerencia: revisar
+Drug-induced photosensitivity,1,0.33,,,0,0,,,sin sugerencia: revisar
+Erosion of skin,1,0.33,,,0,0,,,sin sugerencia: revisar
+Erythema marginatum,1,0.33,Inflamatoria,,0,0,,,sugerencia automática
+Erythema marginatum in acute rheumatic fever,1,0.33,Inflamatoria,,0,0,,,sugerencia automática
+Folliculitis decalvans,1,0.33,Inflamatoria,,0,0,,,sugerencia automática
+Hyperkeratosis of skin,1,0.33,,,0,0,,,sin sugerencia: revisar
+Infestation caused by Sarcoptes scabiei var bovis,1,0.33,,,0,0,,,sin sugerencia: revisar
+Injection site disorder,1,0.33,,,0,0,,,sin sugerencia: revisar
+Lipoma,1,0.33,Excluir,,0,0,,,sugerencia automática
+Localised cutaneous vasculitis,1,0.33,Inflamatoria,,1,0,,,sugerencia automática
+Non-melanin pigmentation due to exogenous substance (disorder),1,0.33,Excluir,,0,0,,,sugerencia automática
+O/E - skin cyst present,1,0.33,Excluir,,0,0,,,sugerencia automática
+OK - Odontogenic keratocyst,1,0.33,Excluir,,0,0,,,sugerencia automática
+Ochronosis,1,0.33,,,0,0,,,sin sugerencia: revisar
+Pemphigus,1,0.33,Inflamatoria,,0,0,,,sugerencia automática
+Photocontact dermatitis [berloque dermatitis],1,0.33,Inflamatoria,,0,0,,,sugerencia automática
+Pyoderma,1,0.33,,,0,0,,,sin sugerencia: revisar
+"Rosai Dorfman disease - I know rare, but I've seen a case like this unilateral.  Rosacea supported bilateral further images",1,0.33,Inflamatoria,,0,0,,,sugerencia automática
+Skin striae,1,0.33,Excluir,,0,0,,,sugerencia automática
+Sneddon-Wilkinson disease,1,0.33,,,0,0,,,sin sugerencia: revisar
+Viral dermatological disorders,1,0.33,,,0,0,,,sin sugerencia: revisar
+Localised skin infection,2,0.32,Inflamatoria,,0,0,,,sugerencia automática
+Abrasion and/or friction burn of thigh without infection,1,0.3,Excluir,,0,0,,,sugerencia automática
+Discrete papular lichen myxedematosus,1,0.3,Inflamatoria,,0,0,,,sugerencia automática
+Pemphigus foliaceus,2,0.3,Inflamatoria,,0,0,,,sugerencia automática
+Superficial frostbite,1,0.3,Inflamatoria,,0,0,,,sugerencia automática
+Tuberculosis of skin and subcutaneous tissue,2,0.3,,,0,0,,,sin sugerencia: revisar
+Abrasion and/or friction burn of lower limb without infection,1,0.27,Excluir,,0,0,,,sugerencia automática
+Acneiform eruption,1,0.27,Inflamatoria,,0,0,,,sugerencia automática
+Cutaneous polyarteritis nodosa,1,0.27,,,0,0,,,sin sugerencia: revisar
+Dermatofibrosarcoma protuberans,1,0.27,,,0,0,,,sin sugerencia: revisar
+Nodular vasculitis,1,0.27,Inflamatoria,,1,0,,,sugerencia automática
+O/E - skin fissure,1,0.27,,,0,0,,,sin sugerencia: revisar
+"Panniculitis, NOS",1,0.27,,,0,0,,,sin sugerencia: revisar
+Perifollicular haemorrhage,1,0.26,,,0,0,,,sin sugerencia: revisar
+Cellulitis of hand excluding finger,1,0.25,Inflamatoria,,1,0,,,sugerencia automática
+Crusted eczematous dermatitis,1,0.25,Inflamatoria,,0,0,,,sugerencia automática
+Pressure ulcer stage 2,1,0.25,,,0,0,,,sin sugerencia: revisar
+Paget disease,2,0.24,,,0,0,,,sin sugerencia: revisar
+Acral erythema,1,0.23,Inflamatoria,,0,0,,,sugerencia automática
+Atrophic glossitis,1,0.23,,,0,0,,,sin sugerencia: revisar
+Burn erythema of abdominal wall,1,0.23,Excluir,,0,0,,,sugerencia automática
+Calciphylaxis cutis,1,0.23,,,0,0,,,sin sugerencia: revisar
+Chronic dermatitis,1,0.23,Inflamatoria,,0,0,,,sugerencia automática
+Chronic ulcer of skin,1,0.23,,,0,0,,,sin sugerencia: revisar
+Contact burn of skin,1,0.23,Excluir,,0,0,,,sugerencia automática
+Hemosiderin pigmentation of skin,1,0.23,Excluir,,0,0,,,sugerencia automática
+Hyperpigmentation disorder,1,0.23,Excluir,,0,0,,,sugerencia automática
+Infection of toe web,1,0.23,Inflamatoria,,0,0,,,sugerencia automática
+Majocchi's granuloma,1,0.23,,,0,0,,,sin sugerencia: revisar
+Mixed diabetic ulcer - foot,1,0.23,,,0,0,,,sin sugerencia: revisar
+Muehrcke lines,1,0.23,,,0,0,,,sin sugerencia: revisar
+Non-specific panniculitis,1,0.23,,,0,0,,,sin sugerencia: revisar
+O/E - purulent pustules,1,0.23,Inflamatoria,,0,0,,,sugerencia automática
+PXE (pseudoxanthoma elasticum) like syndrome,1,0.23,,,0,0,,,sin sugerencia: revisar
+Papular acrodermatitis of childhood,1,0.23,Inflamatoria,,0,0,,,sugerencia automática
+Tufted angioma of skin,1,0.23,Excluir,,0,0,,,sugerencia automática
+gouty tophi,1,0.23,,,0,0,,,sin sugerencia: revisar
+superficial hemorrhage,1,0.23,,,0,0,,,sin sugerencia: revisar
+Abrasion of wrist,2,0.22,Excluir,,0,0,,,sugerencia automática
+Acral persistent papular mucinosis,1,0.22,,,0,0,,,sin sugerencia: revisar
+Cat scratch disease,1,0.22,,,0,0,,,sin sugerencia: revisar
+Dehiscence,1,0.21,,,0,0,,,sin sugerencia: revisar
+Erythema elevatum diutinum,1,0.21,Inflamatoria,,0,0,,,sugerencia automática
+Nail pitting,1,0.21,Excluir,,0,0,,,sugerencia automática
+relapsing polychondritis,1,0.19,,,0,0,,,sin sugerencia: revisar
+Acute ulcer of skin,1,0.18,,,0,0,,,sin sugerencia: revisar
+Angiosarcoma of skin,1,0.18,,,0,0,,,sin sugerencia: revisar
+Bacterial pyoderma,1,0.18,,,0,0,,,sin sugerencia: revisar
+Nevus anemicus,1,0.18,Excluir,,0,0,,,sugerencia automática
+"Vasculitis of the skin, NOS",1,0.18,Inflamatoria,,1,0,,,sugerencia automática
+deep fungal infection,1,0.18,Inflamatoria,,0,0,,,sugerencia automática
+panniculitis of skin,1,0.18,,,0,0,,,sin sugerencia: revisar
+post-sunburn peeling/superficial desquamation,1,0.18,Excluir,,0,0,,,sugerencia automática
+resolving dermatitis,1,0.18,Inflamatoria,,0,0,,,sugerencia automática
+Acquired poikiloderma,1,0.17,,,0,0,,,sin sugerencia: revisar
+Crohn disease of skin,1,0.17,,,0,0,,,sin sugerencia: revisar
+Localised skin eruption due to drugs and medicaments,1,0.17,Inflamatoria,,0,0,,,sugerencia automática
+Acquired digital fibrokeratoma,1,0.16,,,0,0,,,sin sugerencia: revisar
+Benign tumor of dermis,1,0.16,,,0,0,,,sin sugerencia: revisar
+Diffuse xanthoma,1,0.16,,,0,0,,,sin sugerencia: revisar
+Bullosis diabeticorum,1,0.15,,,0,0,,,sin sugerencia: revisar
+Lymphocutaneous sporotrichosis,1,0.14,,,0,0,,,sin sugerencia: revisar
+Xanthoma,1,0.14,,,0,0,,,sin sugerencia: revisar
+Collagenoma,1,0.13,,,0,0,,,sin sugerencia: revisar
+Dermatosis caused by lice,1,0.12,,,0,0,,,sin sugerencia: revisar
+Ichthyosiform dermatosis,1,0.12,,,0,0,,,sin sugerencia: revisar
+Infection of tick bite,1,0.12,Inflamatoria,,0,0,,,sugerencia automática
+Pachyonychia congenita,1,0.12,,,0,0,,,sin sugerencia: revisar
+Pruritic dermatitis,1,0.12,Inflamatoria,,0,0,,,sugerencia automática
+deep vein thrombosis,1,0.12,,,0,0,,,sin sugerencia: revisar
+digital myxoid cyst,1,0.12,Excluir,,0,0,,,sugerencia automática
+Drug-induced pellagra,1,0.11,,,0,0,,,sin sugerencia: revisar
+Leprosy,1,0.1,,,0,0,,,sin sugerencia: revisar
+Skin hypopigmented,1,0.1,Excluir,,0,0,,,sugerencia automática
+Viral infection of skin,1,0.1,Inflamatoria,,0,0,,,sugerencia automática
+Perifolliculitis,1,0.09,Inflamatoria,,0,0,,,sugerencia automática
+Perleche,1,0.08,,,0,0,,,sin sugerencia: revisar
+Erysipelas,1,0.07,Inflamatoria,,1,0,,,sugerencia automática
+Snake bite - wound,1,0.07,Excluir,,0,0,,,sugerencia automática
+Urticarial vasculitis,1,0.06,Inflamatoria,,1,0,,,sugerencia automática
+scurvy,1,0.06,,,0,0,,,sin sugerencia: revisar

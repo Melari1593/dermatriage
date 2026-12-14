@@ -131,8 +131,48 @@ El resultado trae `risk` (`low`, `medium`, `high`), `probabilities`, `confidence
 2. **Casos SCIN con varias etiquetas.** Gana el riesgo más alto del caso.
 3. **Textos de recomendación** (`REFERRAL_TEXT` en `config.py`). Son valores iniciales.
 4. **Objetivo de sensibilidad** (90 % en "alto") y **umbral de confianza** (50 %).
-5. **Árbol de triaje interpretable.** Aprobaste ese protocolo, pero su texto no estaba en esta sesión.
-   No lo implementé. Compártelo y lo agrego como capa sobre el clasificador.
+5. **Árbol de triaje interpretable.** La fase 0 ya está implementada (ver la sección siguiente).
+   Las fases 1 a 4 (detectores de hallazgos, árbol, equidad, validación en Colombia) no.
+
+## Fase 0 del árbol de triaje (protocolo aprobado el 2026-10-29)
+
+Código: `dermatriage/arbol.py` (decisiones clínicas) y `dermatriage/fase0.py` (armonización).
+No necesita TensorFlow ni scikit-learn.
+
+```bash
+# 1. Borrador del mapa etiqueta SCIN -> rama/hoja, con sugerencias automáticas
+python -m dermatriage.cli fase0-mapa --scin data/scin --out docs/fase0/mapa_etiquetas_scin_sugerido.csv
+# 2. Dos médicos revisan el mapa y ponen revisado=1 en cada fila
+# 3. Manifiesto con hojas, etiquetas suaves, pesos de calidad, estratos de color y particiones
+python -m dermatriage.cli fase0 --scin data/scin --mapa docs/fase0/mapa_etiquetas_scin_revisado.csv \
+    --pad data/pad_ufes_20 --out artifacts/fase0
+```
+
+Qué hace:
+
+- Asigna cada imagen a una de 9 hojas: 6 tumorales (de PAD-UFES-20 y de las pocas neoplasias de SCIN)
+  y 3 inflamatorias (Urgente, Prioritario, Rutinario) por reglas de caso de SCIN.
+- SCIN: etiqueta suave con el diferencial ponderado. Excluye el caso si menos de 0,5 del peso cae en hojas válidas.
+- Reglas de caso inflamatorio: síntoma de alarma o condición de alarma -> Urgente;
+  duración de 1 mes o más -> Prioritario; menor o UNKNOWN -> Rutinario;
+  duración desconocida y bloque de síntomas sin responder -> revisión manual (no entra).
+- Peso de calidad: biopsia 1,0 (PAD); consenso clínico 0,8 (PAD sin biopsia); retrospectivo 0,6 (SCIN).
+- Estratos de color: Fitzpatrick (I-II, III-IV, V-VI) y Monk (1-3, 4-6, 7-10). ITA y matiz quedan para después.
+- Particiones 5/7, 1/7, 1/7 por paciente (PAD) o caso (SCIN), estratificadas por fuente y hoja. Semilla fija.
+- Reporte: conteos por hoja, fuente, partición y color; alertas de hojas pequeñas y de atajo de origen; SHA-256 de las entradas.
+- Sin revisión médica del mapa, el comando se niega a correr (salvo `--permitir-sin-revisar`, que marca el reporte como exploratorio).
+
+Resultado exploratorio con SCIN real (mapa sin revisar): `docs/fase0/reporte_exploratorio_scin.md`.
+
+Decisiones pendientes de la fase 0:
+
+- **Nivel del CEC.** El protocolo lo pone en Urgente. El clasificador plano (2026-09-11) lo pone en "medio".
+  `NIVEL_A_RIESGO` en `arbol.py` sigue el protocolo.
+- **Condición de alarma con poco peso.** Hoy cualquier mención en el diferencial marca el caso como Urgente
+  (`PESO_ALARMA_MINIMO = 0.0`). Con SCIN real, 256 de 549 casos urgentes entran solo por una condición de alarma con peso menor de 0,5.
+- **Revisión manual.** 411 casos SCIN no tienen duración ni síntomas respondidos.
+- **Mapa de etiquetas.** 141 de 370 etiquetas no tienen sugerencia (3,7 % del peso). Faltan dos revisores.
+- **PAD-UFES-20.** No se probó con datos reales. Las hojas tumorales dependen casi solo de PAD.
 
 ## Qué NO está verificado
 
@@ -144,7 +184,8 @@ El resultado trae `risk` (`low`, `medium`, `high`), `probabilities`, `confidence
   Los nombres de cáncer (melanoma, BCC, SCC...) deben coincidir con `SCIN_TO_RISK` en `config.py`.
   Revisa la lista de etiquetas sin mapear.
 - **Estructura de carpetas de PAD-UFES-20.** El cargador busca los PNG de forma recursiva.
-- **Ninguna ejecución con datos reales.** Las 19 pruebas usan datos sintéticos.
+- **Ninguna ejecución del modelo con datos reales.** Las 19 pruebas del pipeline usan datos sintéticos.
+  La fase 0 del árbol sí corrió con SCIN real (sin PAD-UFES-20); sus 8 pruebas usan datos sintéticos.
 - **Página web con el modelo real.** Probé la página en un navegador móvil con un modelo sintético
   y un embedder falso. No la probé con Derm Foundation ni con fotos clínicas.
 
