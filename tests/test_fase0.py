@@ -147,6 +147,22 @@ def test_armonizar_scin(directorio_scin):
     assert (tabla["peso_calidad"] == A.PESO_RETROSPECTIVA).all()
 
 
+def test_alarma_con_peso_bajo_no_es_urgente(tmp_path):
+    casos, etiquetas = zip(
+        caso_scin(1, {"Eczema": 0.7, "Drug Rash": 0.3}),                  # alarma < 0,5
+        caso_scin(2, {"Drug Rash": 0.5, "Eczema": 0.5}),                  # alarma = 0,5
+        caso_scin(3, {"Eczema": 0.7, "Drug Rash": 0.3}, fiebre="YES"),    # síntoma de alarma
+    )
+    pd.DataFrame(casos).to_csv(tmp_path / "scin_cases.csv", index=False)
+    pd.DataFrame(etiquetas).to_csv(tmp_path / "scin_labels.csv", index=False)
+    tabla, _ = F.armonizar_scin(tmp_path, mapa_revisado(tmp_path))
+    hojas = tabla.drop_duplicates("group_key").set_index("group_key")["hoja"]
+    assert A.PESO_ALARMA_MINIMO == 0.5
+    assert hojas["scin/1"] == "infl_rutinario"
+    assert hojas["scin/2"] == "infl_urgente"
+    assert hojas["scin/3"] == "infl_urgente"
+
+
 def test_umbral_de_alarma_por_peso(directorio_scin, monkeypatch):
     monkeypatch.setattr(A, "PESO_ALARMA_MINIMO", 0.8)
     tabla, _ = F.armonizar_scin(directorio_scin, mapa_revisado(directorio_scin))

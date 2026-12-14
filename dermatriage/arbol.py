@@ -77,10 +77,9 @@ DURACIONES_AGUDAS = {"ONE_DAY", "LESS_THAN_ONE_WEEK", "ONE_TO_FOUR_WEEKS"}
 SINTOMAS_SIN_RESPUESTA_COLUMNAS_PREFIJO = "other_symptoms_"
 
 # Peso mínimo de una condición de alarma en el diferencial para marcar el caso como Urgente.
-# 0.0 = cualquier mención (conservador). Con SCIN real, 256 de 549 casos urgentes entran
-# solo por una condición de alarma con peso menor de 0,5.
-# PENDIENTE DE DECISIÓN clínica: 0.5 exigiría que la alarma sea el diagnóstico principal.
-PESO_ALARMA_MINIMO = 0.0
+# Decisión de la Dra. Karla (2026-12-14): 0,5 o más, la alarma tiene que ser el diagnóstico principal.
+# Los síntomas de alarma (fiebre, escalofríos, aftas, disnea) marcan Urgente sin depender de este peso.
+PESO_ALARMA_MINIMO = 0.5
 
 # Sugerencias automáticas para el mapa de etiquetas de SCIN.
 # (patrón, rama, hoja, alarma). La primera regla que coincide gana.

@@ -7,15 +7,15 @@ Generado por `python -m dermatriage.cli fase0`. Protocolo: árbol de triaje inte
 
 ## Totales
 
-- Imágenes: 5273
-- Pacientes/casos: 2424
-- scin: 5273 imágenes, 2424 grupos
+- Imágenes: 5216
+- Pacientes/casos: 2390
+- scin: 5216 imágenes, 2390 grupos
 
 ## Exclusiones
 
 - scin_no_evaluable: 1862
 - scin_peso_valido_menor_0_5: 226
-- scin_revision_manual_sin_duracion_ni_sintomas: 411
+- scin_revision_manual_sin_duracion_ni_sintomas: 445
 - scin_sin_diferencial: 48
 - scin_sin_patologia_visible: 62
 
@@ -29,10 +29,10 @@ Generado por `python -m dermatriage.cli fase0`. Protocolo: árbol de triaje inte
 | q_actinica | 14 | 14 |
 | nevo | 10 | 10 |
 | q_seborreica | 17 | 17 |
-| infl_urgente | 1234 | 1234 |
-| infl_prioritario | 824 | 824 |
-| infl_rutinario | 3126 | 3126 |
-| total | 5273 | 5273 |
+| infl_urgente | 656 | 656 |
+| infl_prioritario | 891 | 891 |
+| infl_rutinario | 3580 | 3580 |
+| total | 5216 | 5216 |
 
 ## Hoja × partición
 
@@ -41,13 +41,13 @@ Generado por `python -m dermatriage.cli fase0`. Protocolo: árbol de triaje inte
 | melanoma | 1 | 0 | 0 | 1 |
 | cec | 23 | 5 | 6 | 34 |
 | cbc | 9 | 1 | 3 | 13 |
-| q_actinica | 10 | 2 | 2 | 14 |
+| q_actinica | 11 | 3 | 0 | 14 |
 | nevo | 7 | 0 | 3 | 10 |
-| q_seborreica | 12 | 2 | 3 | 17 |
-| infl_urgente | 880 | 176 | 178 | 1234 |
-| infl_prioritario | 590 | 117 | 117 | 824 |
-| infl_rutinario | 2232 | 447 | 447 | 3126 |
-| total | 3764 | 750 | 759 | 5273 |
+| q_seborreica | 12 | 3 | 2 | 17 |
+| infl_urgente | 469 | 93 | 94 | 656 |
+| infl_prioritario | 635 | 126 | 130 | 891 |
+| infl_rutinario | 2558 | 512 | 510 | 3580 |
+| total | 3725 | 743 | 748 | 5216 |
 
 ## Hoja × Fitzpatrick
 
@@ -59,10 +59,10 @@ Generado por `python -m dermatriage.cli fase0`. Protocolo: árbol de triaje inte
 | q_actinica | 9 | 4 | 0 | 1 | 14 |
 | nevo | 7 | 3 | 0 | 0 | 10 |
 | q_seborreica | 8 | 5 | 4 | 0 | 17 |
-| infl_urgente | 560 | 598 | 57 | 19 | 1234 |
-| infl_prioritario | 315 | 384 | 86 | 39 | 824 |
-| infl_rutinario | 1481 | 1358 | 249 | 38 | 3126 |
-| total | 2414 | 2366 | 396 | 97 | 5273 |
+| infl_urgente | 253 | 358 | 33 | 12 | 656 |
+| infl_prioritario | 343 | 420 | 89 | 39 | 891 |
+| infl_rutinario | 1743 | 1536 | 260 | 41 | 3580 |
+| total | 2397 | 2340 | 386 | 93 | 5216 |
 
 ## Hoja × Monk
 
@@ -74,10 +74,10 @@ Generado por `python -m dermatriage.cli fase0`. Protocolo: árbol de triaje inte
 | q_actinica | 10 | 4 | 0 | 0 | 14 |
 | nevo | 10 | 0 | 0 | 0 | 10 |
 | q_seborreica | 8 | 9 | 0 | 0 | 17 |
-| infl_urgente | 875 | 332 | 19 | 8 | 1234 |
-| infl_prioritario | 558 | 233 | 29 | 4 | 824 |
-| infl_rutinario | 2209 | 794 | 118 | 5 | 3126 |
-| total | 3699 | 1391 | 166 | 17 | 5273 |
+| infl_urgente | 465 | 172 | 16 | 3 | 656 |
+| infl_prioritario | 603 | 255 | 29 | 4 | 891 |
+| infl_rutinario | 2540 | 911 | 120 | 9 | 3580 |
+| total | 3665 | 1370 | 165 | 16 | 5216 |
 
 ## Alertas
 

@@ -156,7 +156,7 @@ Qué hace:
 - Asigna cada imagen a una de 9 hojas: 6 tumorales (de PAD-UFES-20 y de las pocas neoplasias de SCIN)
   y 3 inflamatorias (Urgente, Prioritario, Rutinario) por reglas de caso de SCIN.
 - SCIN: etiqueta suave con el diferencial ponderado. Excluye el caso si menos de 0,5 del peso cae en hojas válidas.
-- Reglas de caso inflamatorio: síntoma de alarma o condición de alarma -> Urgente;
+- Reglas de caso inflamatorio: síntoma de alarma, o condición de alarma con 0,5 o más del diferencial -> Urgente;
   duración de 1 mes o más -> Prioritario; menor o UNKNOWN -> Rutinario;
   duración desconocida y bloque de síntomas sin responder -> revisión manual (no entra).
 - Peso de calidad: biopsia 1,0 (PAD); consenso clínico 0,8 (PAD sin biopsia); retrospectivo 0,6 (SCIN).
@@ -166,13 +166,14 @@ Qué hace:
 - Sin revisión médica del mapa, el comando se niega a correr (salvo `--permitir-sin-revisar`, que marca el reporte como exploratorio).
 
 Resultado exploratorio con SCIN real (mapa sin revisar): `docs/fase0/reporte_exploratorio_scin.md`.
+Guía para los dos revisores del mapa: `docs/fase0/REVISION_MAPA.md`.
 
 Decisiones pendientes de la fase 0:
 
 - ~~**Nivel del CEC.**~~ Resuelto el 2026-12-14: Urgente en el árbol y "alto" en el clasificador plano.
-- **Condición de alarma con poco peso.** Hoy cualquier mención en el diferencial marca el caso como Urgente
-  (`PESO_ALARMA_MINIMO = 0.0`). Con SCIN real, 256 de 549 casos urgentes entran solo por una condición de alarma con peso menor de 0,5.
-- **Revisión manual.** 411 casos SCIN no tienen duración ni síntomas respondidos.
+- ~~**Condición de alarma con poco peso.**~~ Resuelto el 2026-12-14: la condición de alarma necesita
+  0,5 o más del diferencial (`PESO_ALARMA_MINIMO = 0.5`). Los síntomas de alarma siguen marcando Urgente solos.
+- **Revisión manual.** 445 casos SCIN no tienen duración ni síntomas respondidos.
 - **Mapa de etiquetas.** 141 de 370 etiquetas no tienen sugerencia (3,7 % del peso). Faltan dos revisores.
 - **PAD-UFES-20.** No se probó con datos reales. Las hojas tumorales dependen casi solo de PAD.
 
@@ -187,7 +188,7 @@ Decisiones pendientes de la fase 0:
   Revisa la lista de etiquetas sin mapear.
 - **Estructura de carpetas de PAD-UFES-20.** El cargador busca los PNG de forma recursiva.
 - **Ninguna ejecución del modelo con datos reales.** Las 19 pruebas del pipeline usan datos sintéticos.
-  La fase 0 del árbol sí corrió con SCIN real (sin PAD-UFES-20); sus 9 pruebas usan datos sintéticos.
+  La fase 0 del árbol sí corrió con SCIN real (sin PAD-UFES-20); sus 10 pruebas usan datos sintéticos.
 - **Página web con el modelo real.** Probé la página en un navegador móvil con un modelo sintético
   y un embedder falso. No la probé con Derm Foundation ni con fotos clínicas.
 
