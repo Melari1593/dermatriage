@@ -184,3 +184,10 @@ def test_particion_falla_si_hay_fuga():
     m = pd.DataFrame({"group_key": ["a", "a"], "particion": ["entrenamiento", "prueba"]})
     with pytest.raises(AssertionError):
         F.verificar_sin_fuga(m)
+
+
+def test_arbol_y_clasificador_plano_coinciden():
+    from dermatriage.config import PAD_TO_RISK
+
+    for codigo, hoja in A.PAD_A_HOJA.items():
+        assert A.NIVEL_A_RIESGO[A.HOJAS[hoja][2]] == PAD_TO_RISK[codigo], codigo

@@ -14,10 +14,12 @@ ALTO = RISK_INDEX["alto"]
 BAJO = RISK_INDEX["bajo"]
 
 # Decisión de la Dra. Karla (2026-09-11): mapeo de PAD-UFES-20 a riesgo.
+# Cambio (2026-12-14): SCC pasa de "medio" a "alto", igual que el árbol de triaje
+# (CEC = Urgente en el protocolo aprobado el 2026-10-29). Decisión de la Dra. Karla.
 PAD_TO_RISK = {
     "MEL": "alto",
     "BCC": "medio",
-    "SCC": "medio",  # PAD-UFES-20 ya incluye la enfermedad de Bowen en SCC.
+    "SCC": "alto",  # PAD-UFES-20 ya incluye la enfermedad de Bowen en SCC.
     "ACK": "medio",
     "NEV": "bajo",
     "SEK": "bajo",
@@ -30,8 +32,8 @@ SCIN_TO_RISK = {
     "melanoma": "alto",
     "basalcellcarcinoma": "medio",
     "bcc": "medio",
-    "sccsccis": "medio",
-    "squamouscellcarcinoma": "medio",
+    "sccsccis": "alto",
+    "squamouscellcarcinoma": "alto",
     "actinickeratosis": "medio",
     "melanocyticnevus": "bajo",
     "nevus": "bajo",

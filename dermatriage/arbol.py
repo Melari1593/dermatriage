@@ -28,8 +28,7 @@ HOJAS_TUMORALES = [k for k, (_, rama, _) in HOJAS.items() if rama == "Tumoral"]
 NIVELES = ["Urgente", "Prioritario", "Rutinario"]
 
 # Puente con el clasificador plano actual (bajo/medio/alto).
-# PENDIENTE DE DECISIÓN: con este puente, CEC pasa a "alto" (Urgente).
-# En config.PAD_TO_RISK (decisión del 2026-09-11), SCC es "medio".
+# CEC = Urgente = "alto": decisión de la Dra. Karla del 2026-12-14. config.PAD_TO_RISK coincide.
 NIVEL_A_RIESGO = {"Urgente": "alto", "Prioritario": "medio", "Rutinario": "bajo"}
 
 # PAD-UFES-20: código de la columna `diagnostic` -> hoja.

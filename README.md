@@ -7,13 +7,16 @@ Los datos de entrenamiento son PAD-UFES-20 y SCIN.
 > Es una herramienta de apoyo a la decisión. No reemplaza el juicio clínico.
 > Una evaluación offline con datos públicos no equivale a validación clínica.
 
-## Mapeo de riesgo (decisión de la Dra. Karla, 2026-09-11)
+## Mapeo de riesgo (decisión de la Dra. Karla, 2026-09-11; SCC cambiado el 2026-12-14)
 
 | Riesgo | Condiciones |
 |--------|-------------|
-| Alto   | MEL |
-| Medio  | BCC, SCC, ACK |
+| Alto   | MEL, SCC |
+| Medio  | BCC, ACK |
 | Bajo   | NEV, SEK |
+
+El 2026-12-14 SCC pasó de "medio" a "alto", para coincidir con el árbol de triaje (CEC = Urgente).
+Los documentos de `docs/specs` y `docs/plans` del 2026-09-11 conservan el mapeo original como registro.
 
 El mapeo vive en `dermatriage/config.py`. Cambia ese archivo para cambiar el mapeo.
 
@@ -166,8 +169,7 @@ Resultado exploratorio con SCIN real (mapa sin revisar): `docs/fase0/reporte_exp
 
 Decisiones pendientes de la fase 0:
 
-- **Nivel del CEC.** El protocolo lo pone en Urgente. El clasificador plano (2026-09-11) lo pone en "medio".
-  `NIVEL_A_RIESGO` en `arbol.py` sigue el protocolo.
+- ~~**Nivel del CEC.**~~ Resuelto el 2026-12-14: Urgente en el árbol y "alto" en el clasificador plano.
 - **Condición de alarma con poco peso.** Hoy cualquier mención en el diferencial marca el caso como Urgente
   (`PESO_ALARMA_MINIMO = 0.0`). Con SCIN real, 256 de 549 casos urgentes entran solo por una condición de alarma con peso menor de 0,5.
 - **Revisión manual.** 411 casos SCIN no tienen duración ni síntomas respondidos.
@@ -185,7 +187,7 @@ Decisiones pendientes de la fase 0:
   Revisa la lista de etiquetas sin mapear.
 - **Estructura de carpetas de PAD-UFES-20.** El cargador busca los PNG de forma recursiva.
 - **Ninguna ejecución del modelo con datos reales.** Las 19 pruebas del pipeline usan datos sintéticos.
-  La fase 0 del árbol sí corrió con SCIN real (sin PAD-UFES-20); sus 8 pruebas usan datos sintéticos.
+  La fase 0 del árbol sí corrió con SCIN real (sin PAD-UFES-20); sus 9 pruebas usan datos sintéticos.
 - **Página web con el modelo real.** Probé la página en un navegador móvil con un modelo sintético
   y un embedder falso. No la probé con Derm Foundation ni con fotos clínicas.
 

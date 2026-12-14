@@ -44,7 +44,8 @@ def synthetic(n_groups=360, seed=0):
 
 # ---------- configuración ----------
 def test_pad_mapping_is_the_approved_decision():
-    assert PAD_TO_RISK == {"MEL": "alto", "BCC": "medio", "SCC": "medio",
+    # SCC en "alto" desde el 2026-12-14 (CEC = Urgente en el árbol de triaje).
+    assert PAD_TO_RISK == {"MEL": "alto", "BCC": "medio", "SCC": "alto",
                            "ACK": "medio", "NEV": "bajo", "SEK": "bajo"}
 
 
